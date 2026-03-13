@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"C:/Users/Piotr/.claude/skills/ui-ux-pro-max/scripts/search.py\")",
+      "Bash(dir \"C:/Users/Piotr/.claude/skills/ui-ux-pro-max/\")"
+    ]
+  }
+}
